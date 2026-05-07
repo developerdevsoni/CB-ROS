@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma *)",
+      "Bash(npx tsc *)",
+      "Bash(echo \"---EXIT $?---\")",
+      "Bash(node -e ' *)",
+      "Bash(node --experimental-specifier-resolution=node --loader ts-node/esm -e ' *)"
+    ]
+  }
+}

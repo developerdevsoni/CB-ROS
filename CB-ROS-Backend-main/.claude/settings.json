@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sS -m 5 http://localhost:3000/api/users -o /dev/null -w 'HTTP %{http_code}\\\\n')",
+      "Bash(node -e ' *)",
+      "Bash(curl -sS -m 15 -N -X POST http://localhost:3000/api/discovery/stream -H 'Content-Type: application/json' -d '{\"projectId\":\"b75bbe3f-0627-4946-946f-5178b92ec194\",\"count\":5,\"reactionInput\":\"CO₂ + H₂ -> CH₃OH\",\"conditions\":{}}')",
+      "Bash(curl -sS -m 10 -N -X POST http://localhost:3000/api/discovery/stream -H 'Content-Type: application/json' -d '{\"projectId\":\"00000000-0000-0000-0000-000000000000\",\"count\":1,\"conditions\":{}}')",
+      "Bash(curl -sS -m 8 -N -X POST http://localhost:3000/api/discovery/stream -H 'Content-Type: application/json' -d '{\"projectId\":\"00000000-0000-0000-0000-000000000000\",\"count\":1}')",
+      "Bash(ps -p 12374 -o lstart,etime)",
+      "Bash(awk '{print $2, $9, $10, $11, $12}')",
+      "Bash(curl -sS -m 10 -N -X POST http://localhost:3000/api/discovery/stream -H 'Content-Type: application/json' -d '{\"projectId\":\"00000000-0000-0000-0000-000000000000\",\"count\":1}')",
+      "Bash(curl -sS -m 25 -N -X POST http://localhost:3000/api/discovery/stream -H 'Content-Type: application/json' -d '{\"projectId\":\"71027560-8772-4457-8ba6-120039eb6773\",\"count\":5,\"reactionInput\":\"CO₂ + H₂ -> CH₃OH\",\"conditions\":{}}')",
+      "Bash(curl -sS -m 30 -N -X POST http://localhost:3000/api/discovery/stream -H 'Content-Type: application/json' -d '{\"projectId\":\"71027560-8772-4457-8ba6-120039eb6773\",\"count\":5,\"reactionInput\":\"CO₂ + H₂ -> CH₃OH\",\"conditions\":{}}')",
+      "Bash(echo \"EXIT $?\")"
+    ]
+  }
+}
